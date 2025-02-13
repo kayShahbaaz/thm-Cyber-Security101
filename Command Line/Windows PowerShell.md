@@ -76,5 +76,4 @@ we can use the Get-Content cmdlet, which works similarly to the type command
 - ![alt text](images/image-24.png)
 
 ---
-
 _@kayShahbaaz_
