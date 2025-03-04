@@ -71,7 +71,6 @@
     - BGP (Border Gateway Protocol): BGP is the primary routing protocol used on the Internet. It allows different networks (like those of Internet Service Providers) to exchange routing information and establish paths for data to travel between these networks.
     - RIP (Routing Information Protocol): RIP is a simple routing protocol often used in small networks. Routers running RIP share information about the networks they can reach and the number of hops (routers) required to get there. As a result, each router builds a routing table based on this information, choosing the routes with the fewest hops to reach each destination.
    
-
 **NAT:**
 
 -  the IPv4 address space would be depleted quickly. One solution to address depletion is Network Address Translation (NAT).
