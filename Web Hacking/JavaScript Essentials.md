@@ -235,4 +235,5 @@ Built into every modern browser, DevTools let you inspect and debug live web pag
 | DevTools          | Magnifying glasses — inspect everything up close         |
 
 ---
+
 _@kayShahbaaz_
