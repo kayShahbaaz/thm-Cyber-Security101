@@ -131,5 +131,4 @@ This repository is intended for educational purposes only.
 All labs and exercises were performed in legal and authorized environments provided by TryHackMe.
 
 ---
-
 _@kayShahbaaz_
